@@ -302,9 +302,7 @@ div[data-testid="stExpander"] summary {
 """, unsafe_allow_html=True)
 
 
-# --------------------------------------------------
 # HERO SECTION
-# --------------------------------------------------
 
 st.markdown("""
 <div class="hero">
@@ -330,9 +328,6 @@ st.markdown("""
 
 </div>
 """, unsafe_allow_html=True)
-
-
-st.markdown('<div class="custom-divider"></div>', unsafe_allow_html=True)
 
 
 # --------------------------------------------------
