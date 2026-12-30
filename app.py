@@ -379,11 +379,6 @@ st.markdown("""
 </div>
 """, unsafe_allow_html=True)
 
-
-st.markdown('<div class="custom-divider"></div>',
-            unsafe_allow_html=True)
-
-
 # ============================================================
 # ABOUT ME
 # ============================================================
@@ -591,9 +586,6 @@ st.markdown('<div class="custom-divider"></div>',
 # ============================================================
 
 st.markdown("""
-<div class="section-label">04 / GET IN TOUCH</div>
-<div class="section-title">Connect With Me</div>
-
 <div class="contact-card">
 
     <h3>Let's Connect &amp; Collaborate</h3>
@@ -602,8 +594,7 @@ st.markdown("""
         I am interested in connecting with developers, technology
         enthusiasts, and people working in Artificial Intelligence
         and Data Science.
-
-        <br>
+        <br><br>
         Feel free to visit my professional profiles and connect with me.
     </p>
 
@@ -623,7 +614,6 @@ st.markdown("""
 
 </div>
 """, unsafe_allow_html=True)
-
 
 # ============================================================
 # EMAIL CONTACT
