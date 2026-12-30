@@ -13,6 +13,17 @@ st.set_page_config(
 )
 
 # ============================================================
+# PROFILE LINKS
+# ============================================================
+
+LINKEDIN_URL = "https://www.linkedin.com/in/m-aliyaan-shabbir-ahmed"
+X_URL = "https://x.com/Muhamad_Aliyaan"
+
+# The supplied email/account text is not a complete email address.
+# Replace this placeholder with your verified email address.
+EMAIL_ADDRESS = "m.aliyaan.official.com"
+
+# ============================================================
 # CUSTOM CSS
 # ============================================================
 
@@ -23,8 +34,6 @@ st.markdown("""
 
 :root {
     --background: #080A12;
-    --surface: #111522;
-    --surface-light: #171B2B;
     --primary: #A78BFA;
     --secondary: #60A5FA;
     --text: #F5F5F7;
@@ -60,7 +69,7 @@ header[data-testid="stHeader"] {
     padding-bottom: 4rem;
 }
 
-/* HERO SECTION */
+/* HERO */
 
 .hero {
     min-height: 520px;
@@ -80,12 +89,13 @@ header[data-testid="stHeader"] {
 
 .hero-name {
     font-family: 'Space Grotesk', sans-serif;
-    font-size: clamp(48px, 8vw, 104px);
+    font-size: clamp(45px, 7.5vw, 100px);
     font-weight: 700;
-    line-height: 1.02;
-    letter-spacing: -5px;
+    line-height: 1.06;
+    letter-spacing: -4px;
     color: white;
     margin: 0;
+    overflow-wrap: anywhere;
 }
 
 .hero-name span {
@@ -97,6 +107,7 @@ header[data-testid="stHeader"] {
     );
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
+    background-clip: text;
 }
 
 .hero-subtitle {
@@ -133,7 +144,7 @@ header[data-testid="stHeader"] {
     margin-bottom: 25px;
 }
 
-/* ABOUT ME */
+/* ABOUT */
 
 .about-card {
     background: linear-gradient(
@@ -158,7 +169,7 @@ header[data-testid="stHeader"] {
     font-weight: 700;
 }
 
-/* INTEREST CARDS */
+/* FOCUS CARDS */
 
 .focus-card {
     background: rgba(20, 23, 39, 0.85);
@@ -208,8 +219,6 @@ div[data-testid="stExpander"] summary {
     font-weight: 600;
 }
 
-/* EXPANDER CONTENT */
-
 div[data-testid="stExpander"] p,
 div[data-testid="stExpander"] li {
     color: #C1C5D3;
@@ -257,6 +266,34 @@ div[data-testid="stExpander"] li {
     line-height: 1.9;
 }
 
+/* SOCIAL LINKS */
+
+.social-link {
+    display: inline-block;
+    text-decoration: none !important;
+    color: #FFFFFF !important;
+    background: rgba(167, 139, 250, 0.10);
+    border: 1px solid rgba(167, 139, 250, 0.30);
+    border-radius: 10px;
+    padding: 13px 23px;
+    margin: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    transition: all 0.25s ease;
+}
+
+.social-link:hover {
+    background: rgba(124, 58, 237, 0.30);
+    border-color: #A78BFA;
+    transform: translateY(-3px);
+}
+
+.email-text {
+    color: #A1A6B7;
+    font-size: 13px;
+    margin-top: 20px;
+}
+
 /* FOOTER */
 
 .footer {
@@ -267,7 +304,7 @@ div[data-testid="stExpander"] li {
     line-height: 2;
 }
 
-/* MOBILE RESPONSIVENESS */
+/* MOBILE */
 
 @media (max-width: 768px) {
 
@@ -277,7 +314,7 @@ div[data-testid="stExpander"] li {
     }
 
     .hero-name {
-        font-size: clamp(40px, 10vw, 65px);
+        font-size: clamp(38px, 9vw, 65px);
         letter-spacing: -2px;
     }
 
@@ -300,6 +337,12 @@ div[data-testid="stExpander"] li {
 
     .contact-card {
         padding: 25px;
+    }
+
+    .social-link {
+        display: block;
+        margin: 12px auto;
+        max-width: 260px;
     }
 }
 
@@ -465,7 +508,7 @@ st.markdown('<div class="custom-divider"></div>',
 
 
 # ============================================================
-# INTERACTIVE SKILLS EXPLORER
+# SKILLS EXPLORER
 # ============================================================
 
 st.markdown("""
@@ -517,7 +560,6 @@ with st.expander("Artificial Intelligence", expanded=False):
 
 
 with st.expander("Data Science", expanded=False):
-
     st.markdown("""
     - NumPy
     - Pandas
@@ -530,7 +572,6 @@ with st.expander("Data Science", expanded=False):
 
 
 with st.expander("Programming & Development", expanded=False):
-
     st.markdown("""
     - Python
     - Streamlit
@@ -546,20 +587,51 @@ st.markdown('<div class="custom-divider"></div>',
 
 
 # ============================================================
-# CONTACT SECTION
+# CONNECT WITH ME
 # ============================================================
 
 st.markdown("""
-<div class="section-label">04 / CONNECT</div>
-<div class="section-title">Contact</div>
+<div class="section-label">04 / GET IN TOUCH</div>
+<div class="section-title">Connect With Me</div>
 
 <div class="contact-card">
-    <h3>Let's Connect</h3>
+
+    <h3>Let's Connect &amp; Collaborate</h3>
+
     <p>
-        Interested in technology, artificial intelligence,
-        data science, or software development?
-        Feel free to connect with me.
+        I am interested in connecting with developers, technology
+        enthusiasts, and people working in Artificial Intelligence
+        and Data Science.
+
+        <br>
+        Feel free to visit my professional profiles and connect with me.
     </p>
+
+    <a class="social-link"
+       href="https://www.linkedin.com/in/m-aliyaan-shabbir-ahmed"
+       target="_blank"
+       rel="noopener noreferrer">
+       LinkedIn Profile ↗
+    </a>
+
+    <a class="social-link"
+       href="https://x.com/Muhamad_Aliyaan"
+       target="_blank"
+       rel="noopener noreferrer">
+       Follow on X ↗
+    </a>
+
+</div>
+""", unsafe_allow_html=True)
+
+
+# ============================================================
+# EMAIL CONTACT
+# ============================================================
+
+st.markdown("""
+<div class="email-text" style="text-align:center;">
+    Email contact: m.aliyaan.official.com
 </div>
 """, unsafe_allow_html=True)
 
